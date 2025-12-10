@@ -1,6 +1,6 @@
 # 🏋️ Gym Wrapped 2025
 
-A Spotify Wrapped-style year-in-review for your gym progress. Celebrate your fitness journey with beautiful animations and insights into your workout year.
+A Spotify Wrapped-style year-in-review for your gym progress. 
 
 ![Gym Wrapped Preview](https://img.shields.io/badge/React-18.0-61dafb?style=for-the-badge&logo=react)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
