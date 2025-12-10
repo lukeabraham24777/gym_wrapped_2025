@@ -1,0 +1,92 @@
+{
+  "user_id": "usr_9k3j2h4g5f",
+  "account_created": "2023-01-15T08:30:00Z",
+  "subscription_tier": "premium",
+  "email": "fitness.enthusiast@email.com",
+  "profile": {
+    "username": "IronWarrior",
+    "age": 28,
+    "height_cm": 175,
+    "weight_kg": 78,
+    "timezone": "America/Los_Angeles",
+    "preferred_language": "en"
+  },
+  "app_settings": {
+    "notifications_enabled": true,
+    "dark_mode": true,
+    "measurement_system": "imperial",
+    "rest_timer_seconds": 90
+  },
+  "fitness_stats": {
+    "year": 2025,
+    "total_workouts": 152,
+    "total_duration_hours": 240,
+    "total_sets": 1132,
+    "total_reps": 6590,
+    "personal_records": 115,
+    "total_volume_lbs": 1200000,
+    "muscle_groups": {
+      "chest": 22,
+      "legs": 24,
+      "back": 20,
+      "arms": 16,
+      "shoulders": 11,
+      "core": 7
+    },
+    "top_exercises": [
+      {
+        "name": "Chest Fly",
+        "count": 70,
+        "category": "chest"
+      },
+      {
+        "name": "Leg Extension",
+        "count": 67,
+        "category": "legs"
+      },
+      {
+        "name": "Preacher Curl Machine",
+        "count": 65,
+        "category": "arms"
+      }
+    ]
+  },
+  "social": {
+    "friends_count": 23,
+    "followers": 145,
+    "following": 98,
+    "workout_shares": 34,
+    "likes_received": 892
+  },
+  "achievements": [
+    "100_workouts",
+    "early_bird",
+    "consistency_king",
+    "pr_master"
+  ],
+  "last_workout": {
+    "date": "2025-11-28T18:45:00Z",
+    "duration_minutes": 65,
+    "exercises": ["Bench Press", "Squats", "Deadlift"],
+    "calories_burned": 420
+  },
+  "device_info": {
+    "platform": "iOS",
+    "app_version": "3.2.1",
+    "device_model": "iPhone 14 Pro"
+  },
+  "payment_history": [
+    {
+      "date": "2025-01-01",
+      "amount": 9.99,
+      "currency": "USD",
+      "plan": "monthly_premium"
+    },
+    {
+      "date": "2025-02-01",
+      "amount": 9.99,
+      "currency": "USD",
+      "plan": "monthly_premium"
+    }
+  ]
+}
